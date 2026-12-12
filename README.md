@@ -16,3 +16,4 @@ Hébergement : GitHub Pages (branche main, dossier racine).
 - `asp-edition/aurelie-plessis/v1/` — signature d'Aurélie Plessis (ASP Édition by Beecom')
 - `beecom/jean-marc-laplace/v1/`, `beecom/clemence-boucaud/v1/`, `beecom/julien-mondon/v1/`, `beecom/julie-turcaud/v1/` — signatures Beecom' 2026 (480 px, degrade Beecom', sans version mobile)
 - `votre-visibilite-locale/jean-marc-laplace/v1/` — signature Votre Visibilité Locale by Beecom' de Jean-Marc (couleurs du site)
+- `beecom/<personne>/v2/` (Jean-Marc, Clémence, Julien, Julie) et `votre-visibilite-locale/jean-marc-laplace/v2/` — v1 avec pictos mobile et e-mail en version outline, formule de politesse retirée de la signature
